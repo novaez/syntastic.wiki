@@ -1,5 +1,7 @@
 The following checkers are supported by syntastic:
 
+* __ActionScript__:
+    * [[mxmlc|ActionScript:---mxmlc]]
 * __Ada__:
     * [[gcc|Ada:---gcc]]
 * __AppleScript__:
