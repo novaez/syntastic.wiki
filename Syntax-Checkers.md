@@ -62,6 +62,8 @@ The following checkers are supported by syntastic:
     * [[gfortran|Fortran:---gfortran]]
 * __Gentoo Metadata__:
     * [[xmllint|Gentoo---Metadata:---xmllint]]
+* __GLSL__
+    * [[cgc|GLSL:---cgc]]
 * __Go__:
     * [[go|Go:---go]]
     * [[gofmt|Go:---gofmt]]
