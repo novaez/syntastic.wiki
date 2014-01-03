@@ -84,6 +84,7 @@ The following checkers are supported by syntastic:
 * __HSS__:
     * [[hss|HSS:---hss]]
 * __HTML__:
+    * [[jshint|HTML:---jshint]]
     * [[tidy|HTML:---tidy]]
     * [[validator|HTML:---validator]]
     * [[w3|HTML:---w3]]
@@ -198,6 +199,7 @@ The following checkers are supported by syntastic:
 * __VHDL__:
     * [[ghdl|VHDL:---ghdl]]
 * __xHTML__:
+    * [[jshint|xHTML:---jshint]]
     * [[tidy|xHTML:---tidy]]
 * __XML__:
     * [[xmllint|XML:---xmllint]]
