@@ -4,6 +4,14 @@ __JSHint__ is a tool to detect errors and potential problems in
 JavaScript files.  See [the project's page][0] for
 details.
 
+## Checker options:
+<dl>
+<dt>g:syntastic_jshint_exec (string; default: 'jshint')</dt>
+<dd>path to the checker executable</dd>
+<dt>g:syntastic_javascript_jshint_conf (string; default: unset)</dt>
+<dd>path to a configuration file for <b>JSHint</b>.</dd>
+</dl>
+
 ## Note:
 If you're checking files containing tab characters then __JSHint__'s
 idea of tabstop must match Vim's `tabstop`, otherwise syntastic will
