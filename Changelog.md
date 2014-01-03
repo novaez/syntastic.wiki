@@ -18,6 +18,7 @@
 * Added [[flex|Lex:---flex]] checker for Lex (@lcd047)
 * Added [[bison|YACC:---bison]] checker for YACC (@lcd047)
 * Added [[mxmlc|ActionScript:---mxmlc]] checker for ActionScript (@andyearnshaw)
+* Added [[cgc|GLSL:---cgc]] checker for GLSL (@jrahm)
 * Various bugs have been fixed.
 
 ## 3.2.0:
