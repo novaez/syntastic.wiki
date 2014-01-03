@@ -1,6 +1,12 @@
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
-You can instruct Syntastic to use the [online service](http://validator.nu/), or you can install the checker from [sources](http://about.validator.nu/#src), and tell Syntastic to use the local validator.  See [the project's page](http://about.validator.nu/) for more details about __validator__.
+You can instruct Syntastic to use the [online service][0], or you can
+install the checker from [sources][1], and tell Syntastic to use the
+local validator.  See [the project's page][2] for more details about
+__validator__.
+
+## Requirement:
+This checker uses [curl][3].
 
 ## Checker options:
 <dl>
@@ -11,3 +17,8 @@ You can instruct Syntastic to use the [online service](http://validator.nu/), or
 <dt>g:syntastic_html_validator_nsfilter (string; default: empty)</dt>
 <dd>sets the <code>nsfilter</code> for the parser; see the <a href="http://wiki.whatwg.org/wiki/Validator.nu_Common_Input_Parameters#nsfilter">wiki</a> for details</dd>
 </dl>
+
+[0]: http://validator.nu/
+[1]: http://about.validator.nu/#src
+[2]: http://about.validator.nu/
+[3]: http://curl.haxx.se/
