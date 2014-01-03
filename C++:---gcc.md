@@ -60,7 +60,8 @@ format:
 ```vim
 let g:syntastic_cpp_errorformat = '%f:%l:%c: %trror: %m'
 ```
-Set your compiler executable with e.g. (defaults to g++)
+Set your compiler executable with e.g. (defaults to `g++`, or `clang++`
+if `g++` is not found)
 ```vim
 let g:syntastic_cpp_compiler = 'clang++'
 ```
