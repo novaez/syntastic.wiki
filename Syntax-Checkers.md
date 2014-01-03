@@ -155,6 +155,7 @@ The following checkers are supported by syntastic:
     * [[racket|Racket:---racket]]
 * __reStructuredText__:
     * [[rst2pseudoxml|reStructuredText:---rst2pseudoxml]]
+    * [[rstcheck|reStructuredText:---rstcheck]]
 * __Ruby__:
     * [[jruby|Ruby:---jruby]]
     * [[macruby|Ruby:---macruby]]
