@@ -21,6 +21,7 @@
 * Added [[cgc|GLSL:---cgc]] checker for GLSL (@jrahm)
 * Added [[rstcheck|reStructuredText:---rstcheck]] checker for reStructuredText (@myint)
 * Added [[gotype|Go:---gotype]] checker for Go (@neeee)
+* Added [[haml_lint|Haml:---haml_lint]] checker for HAML (@sds)
 * Various bugs have been fixed.
 
 ## 3.2.0:

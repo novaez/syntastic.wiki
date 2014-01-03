@@ -72,6 +72,7 @@ The following checkers are supported by syntastic:
     * [[govet|Go:---govet]]
 * __Haml__:
     * [[haml|Haml:---haml]]
+    * [[haml_lint|Haml:---haml_lint]]
 * __Handlebars__:
     * [[handlebars|Handlebars:---handlebars]]
 * __Haskell__:
