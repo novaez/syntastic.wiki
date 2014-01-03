@@ -12,10 +12,9 @@ profile.
 If the magic comment does not exist, then the dictionary
 `g:syntastic_glsl_extensions` is used to infer the appropriate profile
 from the current file's extension.  If this dictionary does not exist
-either, a default dictionary is used instead.
-
-Finally, if the current file's extension can't be found in any of these
-dictionaries, the checker assumes a vertex shader profile.
+either, a default dictionary is used instead.  Finally, if the current
+file's extension can't be found in these dictionaries, the checker
+assumes a vertex shader profile.
 
 The variable `g:syntastic_glsl_options` can be used to pass additional
 arguments to `cgc`.
