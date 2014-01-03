@@ -68,6 +68,7 @@ The following checkers are supported by syntastic:
     * [[go|Go:---go]]
     * [[gofmt|Go:---gofmt]]
     * [[golint|Go:---golint]]
+    * [[gotype|Go:---gotype]]
     * [[govet|Go:---govet]]
 * __Haml__:
     * [[haml|Haml:---haml]]
