@@ -1,7 +1,23 @@
-Checks OpenGL Shader Language source code for potential compiler errors
+Maintainer:  Joshua Rahm <joshuarahm@gmail.com>
 
-### Checker Options
+__cgc__ is a compiler ithat translates Cg or GLSL programs into OpenGL
+or DirectX code.  See the [manual][0] for more details.
 
-Put the magic comment '// profile: ' followed by the profile for cgc to use. For example use '// profile: glslf' to force the fragment shader profile. If the magic comment does not exist, then the default behavior is to use the dictionary g:syntastic_glsl_cgc_profiles to look up the appropriate file extension to profile. If the dictionary does not exist, then it uses a default dictionary instead. Finally, if all else fails, the checker assumes a vertex shader profile.
+## Checker Options:
 
-The variable g:syntastic_glsl_extra_args exists to be able to pass custom arguments to the cgc compiler.
+Put the magic comment `// profile:` followed by the profile for cgc to
+use.  For example, use `// profile: glslf` to force the fragment shader
+profile.
+
+If the magic comment does not exist, then the dictionary
+`g:syntastic_glsl_extensions` is used to infer the appropriate profile
+from the current file's extension.  If this dictionary does not exist
+either, a default dictionary is used instead.
+
+Finally, if the current file's extension can't be found in any of these
+dictionaries, the checker assumes a vertex shader profile.
+
+The variable `g:syntastic_glsl_options` can be used to pass additional
+arguments to `cgc`.
+
+[0]: http://http.developer.nvidia.com/Cg/cgc.html
