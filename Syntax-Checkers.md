@@ -109,7 +109,7 @@ The following checkers are supported by syntastic:
     * [[clisp|LISP:---clisp]]
 * __LLVM__:
     * [[llvm|LLVM:---llvm]]
-* Limbo
+* __Limbo__
     * [[limbo|Limbo:---limbo]]
 * __Lua__:
     * [[luac|Lua:---luac]]
