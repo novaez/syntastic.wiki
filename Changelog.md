@@ -22,6 +22,7 @@
 * Added [[rstcheck|reStructuredText:---rstcheck]] checker for reStructuredText (@myint)
 * Added [[gotype|Go:---gotype]] checker for Go (@neeee)
 * Added [[haml_lint|Haml:---haml_lint]] checker for HAML (@sds)
+* Rework of the [[python|Python:---python]] checker (@lcd047)
 * Various bugs have been fixed.
 
 ## 3.2.0:

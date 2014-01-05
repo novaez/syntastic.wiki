@@ -1,6 +1,6 @@
-Author: Artem Nezvigin <artem@artnez.com>
+Maintainer:  LCD 47 <lcd047@gmail.com>
 
 This checker uses Python's builtin `compile()` function for detecting syntax errors.
 
-## Note:
-`errorformat` for this checker was derived from: http://www.vim.org/scripts/download_script.php?src_id=1392
+## Requirement:
+The checker needs __Python__ version 2.6 or later.
