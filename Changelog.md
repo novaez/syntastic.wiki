@@ -6,8 +6,10 @@
 * New command `:SyntasticSetLoclist` (@lcd047)
 * `:SyntasticCheck` now accepts multiple parameters (@lcd047)
 * `:SyntasticInfo` now takes an optional argument (@lcd047)
-* `g:syntastic_quiet_warnings` is now deprecated (@lcd047)
-* New options `g:syntastic_quiet_messages` and `g:syntastic_<filetype>_<checker>_quiet_messages` (@lcd047)
+* New command `:SyntasticJavacEditConfig` (@troydm)
+* Option `syntastic_quiet_warnings` is now deprecated (@lcd047)
+* New options `syntastic_quiet_messages` and `syntastic_<filetype>_<checker>_quiet_messages` (@lcd047)
+* Speed optimisations (@lcd047)
 * Various bugs have been fixed.
 
 ### Syntax checker changes:
