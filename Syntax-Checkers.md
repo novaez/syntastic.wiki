@@ -188,6 +188,7 @@ The following checkers are supported by syntastic:
     * [[lacheck|TeX:---lacheck]]
 * __Text__:
     * [[atdtool|Text:---atdtool]]
+    * [[language_check|Text:---language_check]]
 * __Twig__:
     * [[twiglint|Twig:---twiglint]]
 * __TypeScript__:

@@ -6,6 +6,8 @@
 * New command `:SyntasticSetLoclist` (@lcd047)
 * `:SyntasticCheck` now accepts multiple parameters (@lcd047)
 * `:SyntasticInfo` now takes an optional argument (@lcd047)
+* `g:syntastic_quiet_warnings` is now deprecated (@lcd047)
+* New options `g:syntastic_quiet_messages` and `g:syntastic_<filetype>_<checker>_quiet_messages` (@lcd047)
 * Various bugs have been fixed.
 
 ### Syntax checker changes:
@@ -23,6 +25,7 @@
 * Added [[gotype|Go:---gotype]] checker for Go (@neeee)
 * Added [[haml_lint|Haml:---haml_lint]] checker for HAML (@sds)
 * Rework of the [[python|Python:---python]] checker (@lcd047)
+* Added [[language_check|Text:---language_check]] grammar checker (@myint)
 * Various bugs have been fixed.
 
 ## 3.2.0:
