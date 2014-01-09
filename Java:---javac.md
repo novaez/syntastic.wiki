@@ -23,3 +23,11 @@ Maintainers:
 <dt>g:syntastic_java_javac_config_file (Default: '.syntastic_javac_config')</dt>
 <dd>name of the configuration file used by <b>javac</b> (you probably don't need to change this)</dd>
 </dl>
+
+## Using Ant
+
+When using [Ant](http://ant.apache.org/), you can extract the needed path (suppose, a target named, uh, `path`) using this content on your `.syntastic_javac_config` file:
+
+```
+let g:syntastic_java_javac_custom_classpath_command = "ant -q path | grep echo | cut -f2- -d] | tr -d ' ' | tr ':' '\n'"
+```
