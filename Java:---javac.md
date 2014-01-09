@@ -9,8 +9,8 @@ following commands become available after your run javac checker atleast once
 <dd>This opens a buffer in a seperate window. In this buffer you can specify a classpath 
 (each path on a seperate line) or using : (or ; on windows) characters</dd>
 <dt>SyntasticJavacEditConfig</dt>
-<dd>This option is only relevant if you use <b>g:syntastic_java_javac_config_file_enabled</b>. It opens a buffer where you can specify your javac config settings which will be 
-saved into .syntastic_javac_config file. Settings are specified in VimL language</dd>
+<dd>This option is only relevant if you use <code>g:syntastic_java_javac_config_file_enabled</code>. It opens a buffer where you can specify your javac config settings which will be 
+saved into <code>.syntastic_javac_config</code> file. Settings are specified in VimL language</dd>
 </dl>
 
 ## Checker options:
@@ -40,7 +40,7 @@ be in traditional java form as well as specified on seperate lines</dd>
 
 ## Using Ant
 
-When using [Ant](http://ant.apache.org/), you can have custom build target (named for example 'path') that will output your project's classpath. You can then use <b>:SyntasticJavacEditConfig</b> and add the following line to use it with javac checker:
+When using [Ant](http://ant.apache.org/), you can have custom build target (named for example 'path') that will output your project's classpath. You can then use <code>:SyntasticJavacEditConfig</code> and add the following line to use it with javac checker:
 
 ```
 let g:syntastic_java_javac_custom_classpath_command = "ant -q path | grep echo | cut -f2- -d] | tr -d ' ' | tr ':' '\n'"
