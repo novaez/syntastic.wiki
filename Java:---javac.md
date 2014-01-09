@@ -28,20 +28,21 @@ saved into <code>.syntastic_javac_config</code> file. Settings are specified in 
 <dt>g:syntastic_java_javac_temp_dir (Default: set automatically based on OS)</dt>
 <dd>temporary directory used for <code>.class</code> file output; this directory is automatically cleaned after running the checker</dd>
 <dt>g:syntastic_java_javac_autoload_maven_classpath (Default: 1)</dt>
-<dd>if enabled, and a file <code>pom.xml</code> is found in the current working directory, <b>maven</b> is used to load <b>maven</b> project's classpath</dd>
+<dd>if enabled, and a file <code>pom.xml</code> is found in the current working directory, <b>maven</b> is used to load Maven project's classpath</dd>
 <dt>g:syntastic_java_javac_config_file_enabled (Default: 0)</dt>
-<dd>if enabled, a file <code>.syntastic_javac_config</code> containing the classpath is created in the current working directory; you can edit this file using the <code>SyntasticJavacEditClasspath</code> command (the change will take effect next time you run the checker in the current directory)</dd>
+<dd>if enabled, a file <code>.syntastic_javac_config</code> containing the classpath is created in the current working directory; you can edit this file using the <code>SyntasticJavacEditClasspath</code> command; the change will take effect next time you run the checker in the current directory</dd>
 <dt>g:syntastic_java_javac_config_file (Default: '.syntastic_javac_config')</dt>
 <dd>name of the configuration file used by <b>javac</b> (you probably don't need to change this)</dd>
 <dt>g:syntastic_java_javac_custom_classpath_command (Default: '')</dt>
-<dd>when specified will execute a custom command to get a classpath. The command classpath output can
-be in traditional java form as well as specified on seperate lines</dd>
+<dd>when specified will execute a custom command to get a classpath; the command classpath output can
+be in traditional Java form, or specified on seperate lines</dd>
 </dl>
 
 ## Using Ant
 
 When using [Ant](http://ant.apache.org/), you can have custom build target (named for example 'path') that will output your project's classpath. You can then use <code>:SyntasticJavacEditConfig</code> and add the following line to use it with javac checker:
 
-```
-let g:syntastic_java_javac_custom_classpath_command = "ant -q path | grep echo | cut -f2- -d] | tr -d ' ' | tr ':' '\n'"
+```vim
+let g:syntastic_java_javac_custom_classpath_command =
+    \ "ant -q path | grep echo | cut -f2- -d] | tr -d ' ' | tr ':' '\n'"
 ```
