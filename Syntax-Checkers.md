@@ -95,6 +95,7 @@ The following checkers are supported by syntastic:
     * [[closurecompiler|JavaScript:---closurecompiler]]
     * [[eslint|JavaScript:---eslint]]
     * [[gjslint|JavaScript:---gjslint]] (Closure Linter)
+    * [[jscs|JavaScript:---jscs]]
     * [[jshint|JavaScript:---jshint]]
     * [[jsl|JavaScript:---jsl]]
     * [[jslint|JavaScript:---jslint]]

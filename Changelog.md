@@ -28,6 +28,7 @@
 * Added [[haml_lint|Haml:---haml_lint]] checker for HAML (@sds)
 * Rework of the [[python|Python:---python]] checker (@lcd047)
 * Added [[language_check|Text:---language_check]] grammar checker (@myint)
+* Added [[jscs|JavaScript:---jscs]] checker for JavaScript (@lcd047)
 * Various bugs have been fixed.
 
 ## 3.2.0:
