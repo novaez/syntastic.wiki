@@ -6,7 +6,6 @@
 * New command `:SyntasticSetLoclist` (@lcd047)
 * `:SyntasticCheck` now accepts multiple parameters (@lcd047)
 * `:SyntasticInfo` now takes an optional argument (@lcd047)
-* New command `:SyntasticJavacEditConfig` (@troydm)
 * Option `syntastic_quiet_warnings` is now deprecated (@lcd047)
 * New options `syntastic_quiet_messages` and `syntastic_<filetype>_<checker>_quiet_messages` (@lcd047)
 * Speed optimisations (@lcd047)
@@ -27,6 +26,7 @@
 * Added [[gotype|Go:---gotype]] checker for Go (@neeee)
 * Added [[haml_lint|Haml:---haml_lint]] checker for HAML (@sds)
 * Rework of the [[python|Python:---python]] checker (@lcd047)
+* New command `:SyntasticJavacEditConfig` for [[javac|Java:---javac]] (@troydm)
 * Added [[language_check|Text:---language_check]] grammar checker (@myint)
 * Added [[jscs|JavaScript:---jscs]] checker for JavaScript (@lcd047)
 * Various bugs have been fixed.
