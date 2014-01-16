@@ -31,7 +31,7 @@
 * Added [[jscs|JavaScript:---jscs]] checker for JavaScript (@lcd047)
 * Various bugs have been fixed.
 
-## 3.2.0:
+## 3.2.0
 
 ### Core changes:
 * Allow `g:syntastic_filetype_map` to apply to composite filetypes (@lcd047)
