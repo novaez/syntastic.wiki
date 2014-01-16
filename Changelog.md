@@ -1,4 +1,4 @@
-## Development version
+## 3.3.0
 
 ### Core changes:
 * Overhaul of the checker infrastructure (@lcd047)
