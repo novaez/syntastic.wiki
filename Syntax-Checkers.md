@@ -16,13 +16,11 @@ The following checkers are supported by syntastic:
     * [[oclint|C:---oclint]]
     * [[sparse|C:---sparse]]
     * [[splint|C:---splint]]
-    * [[ycm|C:---ycm]] (YouCompleteMe)
 * __C++__:
     * [[cppcheck|C++:---cppcheck]]
     * [[cpplint|C++:---cpplint]]
     * [[gcc|C++:---gcc]]
     * [[oclint|C++:---oclint]]
-    * [[ycm|C++:---ycm]] (YouCompleteMe)
 * __C#__:
     * [[mcs|C#:---mcs]]
 * __CoffeeScript__:
@@ -123,11 +121,9 @@ The following checkers are supported by syntastic:
 * __Objective-C__:
     * [[gcc|Objective-C:---gcc]]
     * [[oclint|Objective-C:---oclint]]
-    * [[ycm|Objective-C:---ycm]] (YouCompleteMe)
 * __Objective-C++__:
     * [[gcc|Objective-C++:---gcc]]
     * [[oclint|Objective-C++:---oclint]]
-    * [[ycm|Objective-C++:---ycm]] (YouCompleteMe)
 * __OCaml__:
     * [[camlp4o|OCaml:---camlp4o]]
 * __Perl__:

@@ -1,3 +1,13 @@
+## Development version
+
+### Core changes:
+* Remove `g:syntastic_delayed_redraws` (@lcd047)
+* Various bugs have been fixed.
+
+### Syntax checker changes:
+* Remove support for YouCompleteMe (@lcd047)
+* Various bugs have been fixed.
+
 ## 3.3.0
 
 ### Core changes:
