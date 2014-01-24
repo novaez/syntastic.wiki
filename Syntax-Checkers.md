@@ -196,6 +196,8 @@ The following checkers are supported by syntastic:
     * [[verilator|Verilog:---verilator]]
 * __VHDL__:
     * [[ghdl|VHDL:---ghdl]]
+* __VimL__:
+    * [[vimlint|VimL:--vimlint]]
 * __xHTML__:
     * [[jshint|xHTML:---jshint]]
     * [[tidy|xHTML:---tidy]]

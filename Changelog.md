@@ -6,6 +6,7 @@
 
 ### Syntax checker changes:
 * Remove support for YouCompleteMe (@lcd047)
+* Added [[vimlint|VimL:--vimlint]] checker for VimL (@lcd047)
 * Various bugs have been fixed.
 
 ## 3.3.0
