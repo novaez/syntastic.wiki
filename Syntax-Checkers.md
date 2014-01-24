@@ -140,7 +140,6 @@ The following checkers are supported by syntastic:
     * [[msgfmt|PO:---msgfmt]]
 * __POD:__
     * [[podchecker|POD:---podchecker]]
-    
 * __Puppet:__
     * [[puppet|Puppet:---puppet]]
     * [[puppetlint|Puppet:---puppetlint]]
