@@ -145,6 +145,7 @@ The following checkers are supported by syntastic:
     * [[puppetlint|Puppet:---puppetlint]]
 * __Python:__
     * [[flake8|Python:---flake8]]
+    * [[frosted|Python:---frosted]]
     * [[pep257|Python:---pep257]]
     * [[pep8|Python:---pep8]]
     * [[py3kwarn|Python:---py3kwarn]]
