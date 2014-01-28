@@ -156,15 +156,15 @@ The argument `a:options` can contain the following keys:
 
 * `exe`
 * `args`
-* `filename`
+* `fname`
 * `post_args`
 * `tail`
 
-The function returns a `makeprg` of the form `<exe> <args> <filename> <post_args> <tail>`.
+The function returns a `makeprg` of the form `<exe> <args> <fname> <post_args> <tail>`.
 
 All arguments are optional, and can be overridden by the user at runtime by setting global variables `g:syntastic_<filetype>_<checker-name>_<option-name>`.
 
-If omitted, `exe` defaults to `self.getExec()` (which is the checker's exe set by `CreateAndRegisterChecker()`), and `filename` is the name of the file being checked, properly escaped.
+If omitted, `exe` defaults to `self.getExec()` (which is the checker's exe set by `CreateAndRegisterChecker()`), and `fname` is the name of the file being checked, properly escaped.
 
 ## Final steps
 
