@@ -32,7 +32,9 @@ function! SyntaxCheckers_ruby_mri_GetHighlightRegex(item)
 endfunction
 
 function! SyntaxCheckers_ruby_mri_GetLocList() dict
-    let makeprg = self.makeprgBuild({ 'args': '-w -T1 -c' })
+    let makeprg = self.makeprgBuild({
+                \ 'args': '-w -T1',
+                \ 'args_after': '-c' })
 
     "this is a hack to filter out a repeated useless warning in rspec files
     "containing lines like
@@ -48,7 +50,8 @@ function! SyntaxCheckers_ruby_mri_GetLocList() dict
     " column offset
     let errorformat .= '%-G%\%.%\%.%\%.%.%#,'
 
-    let errorformat .= '%-GSyntax OK,' .
+    let errorformat .=
+                \ '%-GSyntax OK,' .
                 \ '%E%f:%l: syntax error\, %m,' .
                 \ '%Z%p^,' .
                 \ '%W%f:%l: warning: %m,' .
@@ -154,15 +157,15 @@ Use this function to build a `makeprg`. This function is preferable to manually 
 
 The argument `a:options` can contain the following keys:
 
-* `exe`
-* `args`
-* `fname`
-* `post_args`
-* `tail`
+* `exe_before`, `exe`, `exe_after`
+* `args_before`, `args`, `args_after`
+* `fname_before`, `fname`, `fname_after`
+* `post_args_before`, `post_args`, `post_args_after`
+* `tail_before`, `tail`, `tail_after`
 
-The function returns a `makeprg` of the form `<exe> <args> <fname> <post_args> <tail>`.
+The function returns a `makeprg` of the form `<exe> <args> <fname> <post_args> <tail>`. Each `<option>` is actually `<option_before> <option> <option_after>`, but we omitted `<option_before>` and `<option_after>` for clarity.
 
-All arguments are optional, and can be overridden by the user at runtime by setting global variables `g:syntastic_<filetype>_<checker-name>_<option-name>`.
+All arguments are optional. Each `<option>` can be overridden by the user at runtime by setting global variables `g:syntastic_<filetype>_<checker-name>_<option>`. In contrast, `<option_before>` and `<option_after>` are internal to the checker, and can't be changed by the user. Thus in the example above, `-w -T1` can be overridden by the runtime variable `g:syntastic_ruby_mri_args`, but `-c` is always included in the final `makeprg`.
 
 If omitted, `exe` defaults to `self.getExec()` (which is the checker's exe set by `CreateAndRegisterChecker()`), and `fname` is the name of the file being checked, properly escaped.
 
