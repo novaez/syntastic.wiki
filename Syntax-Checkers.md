@@ -114,6 +114,8 @@ The following checkers are supported by syntastic:
     * [[limbo|Limbo:---limbo]]
 * __Lua:__
     * [[luac|Lua:---luac]]
+* __Make:__
+    * [[gnumake|Make:---gnumake]]
 * __MATLAB:__
     * [[mlint|MATLAB:---mlint]]
 * __NASM:__

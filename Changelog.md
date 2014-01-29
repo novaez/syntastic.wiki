@@ -2,6 +2,7 @@
 
 ### Core changes:
 * Remove `g:syntastic_delayed_redraws` (@lcd047)
+* New options `*_before` and `*_after` for `makeprgBuild()` (@lcd047)
 * Various bugs have been fixed.
 
 ### Syntax checker changes:
@@ -9,6 +10,7 @@
 * Added [[vimlint|VimL:--vimlint]] checker for VimL (@lcd047)
 * Added [[bemhtmllint|BEMHTML:---bemhtmllint]] checker for BEMHTML (@SevInf)
 * Added [[frosted|Python:---frosted]] checker for Python (@sergeybe)
+* Added [[gnumake|Make:---gnumake]] checker for makefiles (@myint)
 * Various bugs have been fixed.
 
 ## 3.3.0
