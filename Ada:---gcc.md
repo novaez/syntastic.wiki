@@ -42,10 +42,11 @@ checking execution via the variable `g:syntastic_ada_compiler_options`:
 ```vim
 let g:syntastic_ada_compiler_options = '-std=c++0x'
 ```
-Additionally the setting `g:syntastic_ada_config_file` allows you to define
-a file that contains additional compiler arguments like include directories
-or CFLAGS. The file is expected to contain one option per line. If none is
-given the filename defaults to `.syntastic_ada_config`:
+Additionally the setting `g:syntastic_ada_config_file` allows you to
+define a file that contains additional compiler arguments like include
+directories or CFLAGS. The file is expected to contain [[one option per
+line|Configuration-Files.md]]. If no filename is given, it defaults to
+`.syntastic_ada_config`:
 ```vim
 let g:syntastic_ada_config_file = '.config'
 ```
