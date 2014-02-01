@@ -19,10 +19,11 @@ checking execution via the variable `g:syntastic_fortran_compiler_options`:
 ```vim
 let g:syntastic_fortran_compiler_options = '-std=f95'
 ```
-Additionally the setting `g:syntastic_fortran_config_file` allows you to define
-a file that contains additional compiler arguments like include directories
-or CFLAGS. The file is expected to contain one option per line. If none is
-given the filename defaults to `.syntastic_fortran_config`:
+Additionally the setting `g:syntastic_fortran_config_file` allows you to
+define a file that contains additional compiler arguments like include
+directories or CFLAGS. The file is expected to contain [[one option per
+line|Configuration-Files]]. If none is given the filename defaults to
+`.syntastic_fortran_config`:
 ```vim
 let g:syntastic_fortran_config_file = '.config'
 ```
