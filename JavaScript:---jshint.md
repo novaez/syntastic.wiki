@@ -36,7 +36,7 @@ other option is to leave __JSHint__'s tabstop alone, and change Vim's
 `tabstop` to 4.  To change Vim's `tabstop`, you can add this to your
 `vimrc`:
 ```vim
-set tabstop = 4
+set tabstop=4
 ```
 
 [0]: http://jshint.com/
