@@ -1,0 +1,1 @@
+Some checkers use configuration files.
