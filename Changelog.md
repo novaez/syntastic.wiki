@@ -11,7 +11,6 @@
 * Added [[vimlint|VimL:--vimlint]] checker for VimL (@lcd047)
 * Added [[bemhtmllint|BEMHTML:---bemhtmllint]] checker for BEMHTML (@SevInf)
 * Added [[frosted|Python:---frosted]] checker for Python (@sergeybe)
-* Added [[gnumake|Make:---gnumake]] checker for makefiles (@myint)
 * Various bugs have been fixed.
 
 ## 3.3.0
