@@ -154,8 +154,8 @@ The following checkers are supported by syntastic:
     * [[pylint|Python:---pylint]]
     * [[python|Python:---python]]
 * __Racket:__
-    * [[racket|Racket:---racket]]
     * [[code-ayatollah|Racket:---code-ayatollah]]
+    * [[racket|Racket:---racket]]
 * __reStructuredText:__
     * [[rst2pseudoxml|reStructuredText:---rst2pseudoxml]]
     * [[rstcheck|reStructuredText:---rstcheck]]
