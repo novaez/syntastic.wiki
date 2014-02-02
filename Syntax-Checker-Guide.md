@@ -163,11 +163,13 @@ The argument `a:options` can contain the following keys:
 * `post_args_before`, `post_args`, `post_args_after`
 * `tail_before`, `tail`, `tail_after`
 
-The function returns a `makeprg` of the form `<exe> <args> <fname> <post_args> <tail>`. Each `<option>` is actually `<option_before> <option> <option_after>`, but we omitted `<option_before>` and `<option_after>` for clarity.
+The function returns a `makeprg` of the form `<exe> <args> <fname> <post_args> <tail>`. Each `<option>` consist actually of `<option_before> <option> <option_after>`, but we omitted `<option_before>` and `<option_after>` for clarity.
 
 All arguments are optional. Each `<option>` can be overridden by the user at runtime by setting global variables `g:syntastic_<filetype>_<checker-name>_<option>`. In contrast, `<option_before>` and `<option_after>` are internal to the checker, and can't be changed by the user. Thus in the example above, `-w -T1` can be overridden by the runtime variable `g:syntastic_ruby_mri_args`, but `-c` is always included in the final `makeprg`.
 
 If omitted, `exe` defaults to `self.getExec()` (which is the checker's exe set by `CreateAndRegisterChecker()`), and `fname` is the name of the file being checked, properly escaped.
+
+The values in `a:options` can be either strings, or lists (of strings). Strings are used unchanged, and the user is responsible for escaping all characters that are special to the shell. List values have their elements automatically escaped (using Vim's idea of shell escaping for the current shell), then the results are joined, separated by spaces. This applies both to the values set inside the checkers, and to the values read from user variables, as described above.
 
 ## Final steps
 
