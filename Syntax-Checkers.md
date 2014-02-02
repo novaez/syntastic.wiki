@@ -186,6 +186,8 @@ The following checkers are supported by syntastic:
 * __TeX:__
     * [[chktex|TeX:---chktex]]
     * [[lacheck|TeX:---lacheck]]
+* __Texinfo:__
+    * [[makeinfo|Texinfo:---makeinfo]]
 * __Text:__
     * [[atdtool|Text:---atdtool]]
     * [[language_check|Text:---language_check]]

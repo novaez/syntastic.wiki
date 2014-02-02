@@ -12,6 +12,7 @@
 * Added [[bemhtmllint|BEMHTML:---bemhtmllint]] checker for BEMHTML (@SevInf)
 * Added [[frosted|Python:---frosted]] checker for Python (@sergeybe)
 * Added [[code-ayatollah|Racket:---code-ayatollah]] checker for Racket (@lcd047)
+* Added [[makeinfo|Texinfo:---makeinfo]] checker for texinfo (@lcd047)
 * Various bugs have been fixed.
 
 ## 3.3.0
