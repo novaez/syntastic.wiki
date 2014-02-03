@@ -1,3 +1,5 @@
+- - -
+
 1\.  [Checker directory structure](#checkerdirectorystructure)  
 2\.  [Checker anatomy](#checkeranatomy)  
 2.1\.  [`IsAvailable()` callback](#isavailablecallback)  
