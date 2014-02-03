@@ -1,11 +1,26 @@
-So you wanna write a syntax checker? Read this page to find out how.
+1\.  [Checker directory structure](#checkerdirectorystructure)  
+2\.  [Checker anatomy](#checkeranatomy)  
+2.1\.  [`IsAvailable()` callback](#isavailablecallback)  
+2.2\.  [`GetLocList()` callback](#getloclistcallback)  
+2.3\.  [`GetHighlightRegex(item)` callback](#gethighlightregexitemcallback)  
+2.4\.  [Call to `g:SyntasticRegistry.CreateAndRegisterChecker()`](#calltosyntasticregistry)  
+3\.  [Helper functions](#helperfunctions)  
+3.1\.  [`SyntasticMake(options)`](#syntasticmakeoptions)  
+3.2\.  [`makeprgBuild(options)`](#makeprgbuildoptions)  
+4\.  [Final steps](#finalsteps)  
 
-## Checker directory structure
+- - -
+
+<a name="checkerdirectorystructure"></a>
+
+## 1\. Checker directory structure
 Checkers go in `syntax_checkers/<filetype>/<checker_name>.vim`
 
 `<checker_name>` can be essentially anything, but is usually named after the checker exe.
 
-## Checker anatomy
+<a name="checkeranatomy"></a>
+
+## 2\. Checker anatomy
 
 We will use a (slightly modified) version of the ruby/mri checker as an example:
 
@@ -74,12 +89,16 @@ unlet s:save_cpo
 ```
 Lets go over the parts of this file in detail.
 
-### `IsAvailable()` callback
+<a name="isavailablecallback"></a>
+
+### 2.1\. `IsAvailable()` callback
 This callback is used by the core to determine whether the checker is available. It should verify that the checker exe is installed and that any other environment dependencies are met. The checker exe's is defined below as the checker's `exec` attribute, and is available here as `self.getExec()`.
 
 If the callback simply checks that the checker exe is present, the callback may be omitted (there is a default function that just returns `executable(self.getExec())`).
 
-### `GetLocList()` callback
+<a name="getloclistcallback"></a>
+
+### 2.2\. `GetLocList()` callback
 This callback should perform the syntax check and return the results in the form of a quickfix list. See `:help getqflist()` for details of the format.
 
 The function usually follows the same format for all checkers:
@@ -90,7 +109,9 @@ The function usually follows the same format for all checkers:
 
 Notice how unexpected/strange parts of the errorformat string are documented on their own. This is good practice for maintenance reasons.
 
-### `GetHighlightRegex(item)` callback
+<a name="gethighlightregexitemcallback"></a>
+
+### 2.3\. `GetHighlightRegex(item)` callback
 
 Syntastic can highlight the erroneous parts of lines, and this callback is used to determine what those parts are.
 
@@ -106,7 +127,9 @@ The parameter `a:item` that gets passed in is an element from a quickfix list; s
 
 Please note that, unlike the above callbacks, `GetHighlightRegex()` is __not__ a dictionary function.
 
-### Call to `g:SyntasticRegistry.CreateAndRegisterChecker()`
+<a name="calltosyntasticregistry"></a>
+
+### 2.4\. Call to `g:SyntasticRegistry.CreateAndRegisterChecker()`
 
 Every checker needs to call this function to tell syntastic that it exists. The parameters that are passed in will determine the filetype the checker is used for, the names of the functions that syntastic looks for, and the name of the checker's exe.
 
@@ -114,9 +137,13 @@ The `exec` attribute determines the checker's exe, and it can be omitted if it i
 
 In the above example, if we had passed in `{ 'filetype': 'java', 'name': 'foobar' }` then syntastic would use the checker for java files, the checker's exe would be `foobar`, and syntastic would look for functions named `SyntaxCheckers_java_foobar_GetLocList` etc.
 
-## Helper functions
+<a name="helperfunctions"></a>
 
-### `SyntasticMake(options)`
+## 3\. Helper functions
+
+<a name="syntasticmakeoptions"></a>
+
+### 3.1\. `SyntasticMake(options)`
 
 Almost every checker calls this function to actually perform the check.
 
@@ -151,7 +178,9 @@ Currently, the postprocessing functions that can be specified are:
 * `cygwinRemoveCR` - removes carriage return characters from error text
 * `filterForeignErrors` - filters out the errors referencing other files.
 
-### `makeprgBuild(options)`
+<a name="makeprgbuildoptions"></a>
+
+### 3.2\. `makeprgBuild(options)`
 
 Use this function to build a `makeprg`. This function is preferable to manually building the makeprg string as it allows users to override parts of it as they like.
 
@@ -171,7 +200,9 @@ If omitted, `exe` defaults to `self.getExec()` (which is the checker's exe set b
 
 The values in `a:options` can be either strings, or lists (of strings). Strings are used unchanged, and the user is responsible for escaping all characters that are special to the shell. List values have their elements automatically escaped (using Vim's idea of shell escaping for the current shell), then the results are joined, separated by spaces. This applies both to the values set inside the checkers, and to the values read from user variables, as described above.
 
-## Final steps
+<a name="finalsteps"></a>
+
+## 4\. Final steps
 
 If your new checker handles a filetype previously unknown to syntastic, you should also add it to `s:defaultCheckers` in `plugin/syntastic/registry.vim`. If you don't, syntastic won't suggest the new filetype in command completions.
 
