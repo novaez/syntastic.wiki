@@ -2,6 +2,7 @@ Currently, the following checkers can read some of their options from
 configuration files:
 
 * [[ada/gcc|Ada:---gcc]]
+* [[c/avrgcc|C:---avrgcc]]
 * [[c/cppcheck|C:---cppcheck]]
 * [[c/gcc|C:---gcc]]
 * [[c/oclint|C:---oclint]]
