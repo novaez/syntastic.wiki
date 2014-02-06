@@ -13,6 +13,7 @@
 * Added [[frosted|Python:---frosted]] checker for Python (@sergeybe)
 * Added [[code-ayatollah|Racket:---code-ayatollah]] checker for Racket (@lcd047)
 * Added [[makeinfo|Texinfo:---makeinfo]] checker for texinfo (@lcd047)
+* Added [[avrgcc|C:---avrgcc]] checker for AVR sources (@karel-) 
 * Various bugs have been fixed.
 
 ## 3.3.0

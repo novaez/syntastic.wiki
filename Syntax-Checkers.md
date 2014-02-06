@@ -11,6 +11,7 @@ The following checkers are supported by syntastic:
 * __BEMHTML:__
     * [[bemhtmllint|BEMHTML:---bemhtmllint]]
 * __C:__
+    * [[avrgcc|C:---avrgcc]]
     * [[checkpatch|C:---checkpatch]]
     * [[cppcheck|C:---cppcheck]]
     * [[gcc|C:---gcc]]
