@@ -10,6 +10,7 @@
 3.1\.  [`SyntasticMake(options)`](#syntasticmakeoptions)  
 3.2\.  [`makeprgBuild(options)`](#makeprgbuildoptions)  
 4\.  [Final steps](#finalsteps)  
+5\.  [External checkers](#external)  
 
 - - -
 
@@ -95,6 +96,7 @@ Lets go over the parts of this file in detail.
 <a name="isavailablecallback"></a>
 
 ### 2.1\. `IsAvailable()` callback
+
 This callback is used by the core to determine whether the checker is available. It should verify that the checker exe is installed and that any other environment dependencies are met. The checker exe is defined below as the checker's `exec` attribute, and is available here as `self.getExec()`.
 
 If the callback simply checks that the checker exe is present, the callback may be omitted (there is a default function that just returns `executable(self.getExec())`).
@@ -104,10 +106,12 @@ The same checker exe but properly escaped for being run in a shell is available 
 let checker_new = syntastic#util#versionIsAtLeast(syntastic#util#getVersion(
             \ self.getExecEscaped() . ' --version'), [2, 1])
 ```
+Please note that the results of `IsAvailable()` are cached. Thus if you install a known checker after syntastic has started, the new checker will be picked up by syntastic only the next time you restart Vim.
 
 <a name="getloclistcallback"></a>
 
 ### 2.2\. `GetLocList()` callback
+
 This callback should perform the syntax check and return the results in the form of a quickfix list. See `:help getqflist()` for details of the format.
 
 The function usually follows the same format for all checkers:
@@ -137,6 +141,7 @@ The parameter `a:item` that gets passed in is an element from a quickfix list; s
 Please note that, unlike the above callbacks, `GetHighlightRegex()` is __not__ a dictionary function.
 
 <a name="calltosyntasticregistry"></a>
+
 
 ### 2.4\. Call to `g:SyntasticRegistry.CreateAndRegisterChecker()`
 
@@ -216,3 +221,19 @@ The values in `a:options` can be either strings, or lists (of strings). Strings 
 If your new checker handles a filetype previously unknown to syntastic, you should also add it to `s:defaultCheckers` in `plugin/syntastic/registry.vim`. If you don't, syntastic won't suggest the new filetype in command completions.
 
 Last but not least, write a short description of the checker for the [[wiki|Syntax-Checkers]], and include it in your pull request. If your checker has non-standard options, make sure to document them too.
+
+<a name="external"></a>
+
+## 5\. External checkers
+
+Syntastic can use checkers located in foreign plugins, outside syntastic's tree.  To create such a checker, write it following the above description and put it in a file `syntax_checkers/<filetype>/<checker>.vim` in the root directory of your plugin.
+
+If your checker adds a filetype previously unknown to syntastic and you care about proper tab completion, you need to tell syntastic about it.  The variable `g:syntastic_extra_filetypes` can be used for this purpose.  It's supposed to be a list of filetypes handled by external checkers, so you might want to add something like this to the initialization section of your plugin:
+```vim
+if exists('g:syntastic_extra_filetypes')
+    call add(g:syntastic_extra_filetypes, '<filetype>')
+else
+    let g:syntastic_extra_filetypes = ['<filetype>']
+endif
+```
+Syntastic won't try to register your checker until it actually has to run it, so normally you shouldn't need to worry about your plugin being loaded before, or after syntastic.
