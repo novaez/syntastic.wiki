@@ -8,6 +8,8 @@ The following checkers are supported by syntastic:
     * [[osacompile|AppleScript:---osacompile]]
 * __AsciiDoc:__
     * [[asciidoc|AsciiDoc:---asciidoc]]
+* __ASM:__
+    * [[gcc|ASM:---gcc]]
 * __BEMHTML:__
     * [[bemhtmllint|BEMHTML:---bemhtmllint]]
 * __C:__
