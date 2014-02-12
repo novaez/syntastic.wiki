@@ -210,6 +210,8 @@ The function returns a `makeprg` of the form `<exe> <args> <fname> <post_args> <
 
 All arguments are optional. Each `<option>` can be overridden by the user at runtime by setting global variables `g:syntastic_<filetype>_<checker-name>_<option>`. In contrast, `<option_before>` and `<option_after>` are internal to the checker, and can't be changed by the user. Thus in the example above, `-w -T1` can be overridden by the runtime variable `g:syntastic_ruby_mri_args`, but `-c` is always included in the final `makeprg`.
 
+Variables `g:syntastic_<filetype>_<checker-name>_<option>` also have buffer-local versions `b:syntastic_<filetype>_<checker-name>_<option>`. As you probably expect, these take precedence over the global ones.
+
 If omitted, `exe` defaults to `self.getExecEscaped()` (which is the checker's exe set by `CreateAndRegisterChecker()`), and `fname` is the name of the file being checked, both properly escaped for being passed to a shell.
 
 The values in `a:options` can be either strings, or lists (of strings). Strings are used unchanged, and the user is responsible for escaping all characters that are special to the shell. List values have their elements automatically escaped (using Vim's idea of shell escaping for the current shell), then the results are joined, separated by spaces. This applies both to the values set inside the checkers, and to the values read from user variables, as described above.
