@@ -59,6 +59,7 @@ The following checkers are supported by syntastic:
     * [[elixir|Elixir:---elixir]]
 * __Erlang:__
     * [[escript|Erlang:---escript]]
+    * [[syntaxerl|Erlang:---syntaxerl]]
 * __eRuby:__
     * [[ruby|eRuby:---ruby]]
 * __Fortran:__

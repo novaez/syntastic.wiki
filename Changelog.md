@@ -15,6 +15,7 @@
 * Added [[makeinfo|Texinfo:---makeinfo]] checker for texinfo (@lcd047)
 * Added [[avrgcc|C:---avrgcc]] checker for AVR sources (@karel-) 
 * Added [[gcc|ASM:---gcc]] checker for AT&T and Intel assembly files (@jrahm)
+* Added [[syntaxerl|Erlang:---syntaxerl]] checker for Erlang (@locojay)
 * Various bugs have been fixed.
 
 ## 3.3.0
