@@ -1,3 +1,7 @@
 Maintainer:  locojay
 
-[syntaxerl](https://github.com/ten0s/syntaxerl) is a syntax checker for erlang. It uses [rebar](https://github.com/basho/rebar) to determine correct deps and libs paths.
+[syntaxerl][0] is a syntax checker for Erlang. It uses [rebar][1] to
+determine correct deps and libs paths.
+
+[0]: https://github.com/ten0s/syntaxerl
+[1]: https://github.com/basho/rebar
