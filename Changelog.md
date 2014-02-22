@@ -17,6 +17,7 @@
 * Added [[avrgcc|C:---avrgcc]] checker for AVR sources (@karel-) 
 * Added [[gcc|ASM:---gcc]] checker for AT&T and Intel assembly files (@jrahm)
 * Added [[syntaxerl|Erlang:---syntaxerl]] checker for Erlang (@locojay)
+* Added [[jsxhint|JavaScript:---jsxhint]] checker for JSX (@thomasboyt)
 * Various bugs have been fixed.
 
 ## 3.3.0

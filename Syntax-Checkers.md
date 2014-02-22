@@ -103,6 +103,7 @@ The following checkers are supported by syntastic:
     * [[jshint|JavaScript:---jshint]]
     * [[jsl|JavaScript:---jsl]]
     * [[jslint|JavaScript:---jslint]]
+    * [[jsxhint|JavaScript:---jsxhint]]
 * __JSON:__
     * [[jsonlint|JSON:---jsonlint]]
     * [[jsonval|JSON:---jsonval]]
