@@ -5,6 +5,8 @@
 * New options `*_before` and `*_after` for `makeprgBuild()` (@lcd047)
 * New jump mode for `g:syntastic_auto_jump` (@lcd047)
 * New buffer-local user variables `b:syntastic_<filetype>_<checker>_<option>` (@lcd047)
+* Overhaul of the checker registry (@lcd047)
+* Speed optimisations (@lcd047)
 * Various bugs have been fixed.
 
 ### Syntax checker changes:
