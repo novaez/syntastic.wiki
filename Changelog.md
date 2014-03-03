@@ -10,6 +10,7 @@
 * Various bugs have been fixed.
 
 ### Syntax checker changes:
+* Disable the [[perl|Perl:---perl]] checker by default, for security reasons (lcd047)
 * Remove support for YouCompleteMe (@lcd047)
 * Added [[vimlint|VimL:--vimlint]] checker for VimL (@lcd047)
 * Added [[bemhtmllint|BEMHTML:---bemhtmllint]] checker for BEMHTML (@SevInf)
