@@ -131,9 +131,9 @@ Syntastic can highlight the erroneous parts of lines, and this callback is used 
 This callback is optional.
 
 For example, in ruby, this is a common warning:
-
-    warning: assigned but unused variable - SomeVariable
-
+```
+warning: assigned but unused variable - SomeVariable
+```
 The above example would return `\V\<SomeVariable\>` which would cause occurrences of `SomeVariable` to be highlighted on the line in question.
 
 The parameter `a:item` that gets passed in is an element from a quickfix list; see `:help getqflist()` for the contents. The callback should return a regular expression pattern matching the current error. At runtime a `\%l` is prepended to this pattern (see `:help /\%l`), in order to localise the match to the relevant line.
@@ -229,6 +229,16 @@ Last but not least, write a short description of the checker for the [[wiki|Synt
 ## 5\. External checkers
 
 Syntastic can use checkers located in foreign plugins, outside syntastic's tree.  To create such a checker, write it following the above description and put it in a file `syntax_checkers/<filetype>/<checker>.vim` in the root directory of your plugin.
+
+If your checker needs to call preprocess or postprocess functions defined outside syntastic's tree, you have to add them to `Preprocess` and `Postprocess` options to `SyntasticMake()`, rather than the usual (lower case) `preprocess` and `postprocess`:
+```vim
+let loclist = SyntasticMake({
+        \ 'makeprg': makeprg,
+        \ 'errorformat': errorformat,
+        \ 'Preprocess': 'my_preprocess',
+        \ 'Postprocess': ['my_postprocess'] })
+```
+This will tell syntastic to call `my_preprocess()` and `my_postprocess()`, rather than `syntastic#preprocess#my_preprocess()` and `syntastic#postprocess#my_postprocess()` it would normally call.
 
 If your checker adds a filetype previously unknown to syntastic and you care about proper tab completion, you need to tell syntastic about it.  The variable `g:syntastic_extra_filetypes` can be used for this purpose.  It's supposed to be a list of filetypes handled by external checkers, so you might want to add something like this to the initialization section of your plugin:
 ```vim
