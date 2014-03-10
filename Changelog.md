@@ -10,7 +10,7 @@
 * Various bugs have been fixed.
 
 ### Syntax checker changes:
-* Disable the [[perl|Perl:---perl]] checker by default, for security reasons (lcd047)
+* Disable the [[perl|Perl:---perl]] checker by default, for [security reasons][0] (lcd047)
 * Remove support for YouCompleteMe (@lcd047)
 * Added [[vimlint|VimL:--vimlint]] checker for VimL (@lcd047)
 * Added [[bemhtmllint|BEMHTML:---bemhtmllint]] checker for BEMHTML (@SevInf)
@@ -136,3 +136,5 @@ There have been almost 570 commits since version 2.3.0 so the changes are simply
 
 * Many new and updated checkers.
 * Refactor most checkers to use a new system of makeprg generation. This allows users to override parts of the syntax checker shell command easily. See `:help syntastic-config-makeprg`.
+
+[0]: https://github.com/scrooloose/syntastic/issues/1013
