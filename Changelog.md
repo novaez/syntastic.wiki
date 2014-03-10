@@ -1,4 +1,4 @@
-## Development version
+## 3.4.0
 
 ### Core changes:
 * Remove `g:syntastic_delayed_redraws` (@lcd047)
