@@ -1,3 +1,8 @@
+## Development version
+
+### Syntax checker changes:
+* Various bugs have been fixed.
+
 ## 3.4.0
 
 ### Core changes:
