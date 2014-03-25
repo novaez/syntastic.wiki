@@ -12,7 +12,9 @@ details.
 <dd>path to a configuration file for <b>JSHint</b>.</dd>
 </dl>
 
-## Note:
+## Notes:
+Syntastic requires __JSHint__ version 1.0.0 or later.
+
 If you're checking files containing tab characters then __JSHint__'s
 idea of tabstop must match Vim's `tabstop`, otherwise syntastic will
 highlight the errors at shifted positions.  By default __JSHint__'s
