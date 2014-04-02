@@ -44,9 +44,9 @@ let g:syntastic_objc_compiler_options = '-ansi'
 ```
 Additionally the setting `g:syntastic_objc_config_file` allows you to
 define a file that contains additional compiler arguments like include
-directories or CFLAGS. The file is expected to contain [[one option per
-line|Configuration-Files]]. If no filename is given, it defaults to
-`.syntastic_objc_config`:
+directories or CFLAGS. The file is expected to contain
+[[one option per line|Configuration-Files]]. If no filename is given,
+it defaults to `.syntastic_objc_config`:
 ```vim
 let g:syntastic_objc_config_file = '.config'
 ```

@@ -21,9 +21,9 @@ let g:syntastic_verilog_compiler_options = '-Wall'
 ```
 Additionally the setting `g:syntastic_verilog_config_file` allows you to
 define a file that contains additional compiler arguments like include
-directories or CFLAGS. The file is expected to contain [[one option per
-line|Configuration-Files]]. If none is given the filename defaults to
-`.syntastic_verilog_config`:
+directories or CFLAGS. The file is expected to contain
+[[one option per line|Configuration-Files]]. If none is given the filename
+defaults to `.syntastic_verilog_config`:
 ```vim
 let g:syntastic_verilog_config_file = '.config'
 ```
