@@ -46,5 +46,18 @@ special characters.
 Lines starting with `-I` are assumed to be include paths, and are handled
 specially.  If the path following a `-I` is relative, it's treated as
 being relative to the current configuration file, and is replaced by the
-corresponding absolute path.  If the path is absolute to begin with, it's left
-unchanged.
+corresponding absolute path.  If the path is absolute to begin with, it is
+left unchanged.
+
+Please note that, aside from `-I`, syntastic doesn't try to keep track of
+options with arguments.  If you need to pass f.i. `-aux-info filename` to your
+compiler you have to write `-aux-info` and `filename` on separate lines in the
+configuration file, otherwise syntastic will quote the space and merge them in
+a single string, which is probably not what you mean:
+```
+-aux-info
+filename
+```
+In the same vein, `=` in options not special in any way.  As stated above,
+everything on a line (with the exception of lines starting with `-I`, as
+noted) is considered an "option" and escaped.
