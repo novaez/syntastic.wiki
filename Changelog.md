@@ -1,6 +1,8 @@
 ## Development version
 
 ### Syntax checker changes:
+* Added [[lint|R:---lint]] checker for R (lcd047)
+* Added [[svtools|R:---svtools]] checker for R (lcd047)
 * Various bugs have been fixed.
 
 ## 3.4.0

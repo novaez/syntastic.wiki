@@ -158,6 +158,9 @@ The following checkers are supported by syntastic:
     * [[pylama|Python:---pylama]]
     * [[pylint|Python:---pylint]]
     * [[python|Python:---python]]
+* __R:__
+    * [[lint|R:---lint]]
+    * [[svtools|R:---svtools]]
 * __Racket:__
     * [[code-ayatollah|Racket:---code-ayatollah]]
     * [[racket|Racket:---racket]]
