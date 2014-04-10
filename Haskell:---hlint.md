@@ -1,7 +1,7 @@
 Maintainer:  Nicolas Wu <nicolas.wu@gmail.com>
 
-__HLint__ is a linter and style checker for Haskell programs.
-See [the program's page][0] for details.
+__HLint__ is a linter and style checker for Haskell.
+See [the project's page][0] for details.
 
 ## Note:
 If you're checking files containing tab characters, then Vim's `tabstop`
