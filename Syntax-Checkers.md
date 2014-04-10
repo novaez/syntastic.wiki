@@ -83,6 +83,7 @@ The following checkers are supported by syntastic:
     * [[ghc-mod|Haskell:---ghc-mod]]
     * [[hdevtools|Haskell:---hdevtools]]
     * [[hlint|Haskell:---hlint]]
+    * [[scan|Haskell:---scan]]
 * __Haxe:__
     * [[haxe|Haxe:---haxe]]
 * __HSS:__

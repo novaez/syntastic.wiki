@@ -3,6 +3,7 @@
 ### Syntax checker changes:
 * Added [[lint|R:---lint]] checker for R (lcd047)
 * Added [[svtools|R:---svtools]] checker for R (lcd047)
+* Added [[scan|Haskell:---scan]] checker for Haskell (lcd047)
 * Various bugs have been fixed.
 
 ## 3.4.0
