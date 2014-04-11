@@ -4,9 +4,9 @@ __scan__ is a style checker for Haskell.  See [the project's page][0]
 for details.
 
 ## Note:
-If you're checking files containing tab characters, then Vim's `tabstop`
+If you're checking files containing tab characters, Vim's `tabstop`
 must match __scan__'s idea of tabstop, otherwise column numbers will be
-shifted.  At the time of this writing, __scan__'s tabstop is hardcoded
+shifted.  At the time of this writing __scan__'s tabstop is hardcoded
 to 8, so you should probably add something like this to your vimrc:
 ```vim
 set tabstop=8
