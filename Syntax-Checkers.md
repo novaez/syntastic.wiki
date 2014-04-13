@@ -216,6 +216,7 @@ The following checkers are supported by syntastic:
     * [[jshint|xHTML:---jshint]]
     * [[tidy|xHTML:---tidy]]
 * __XML:__
+    * [[plutil|XML:---plutil]]
     * [[xmllint|XML:---xmllint]]
 * __XSLT:__
     * [[xmllint|XSLT:---xmllint]]
