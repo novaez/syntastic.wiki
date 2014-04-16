@@ -9,6 +9,7 @@
 3\.  [Helper functions](#helperfunctions)  
 3.1\.  [`SyntasticMake(options)`](#syntasticmakeoptions)  
 3.2\.  [`makeprgBuild(options)`](#makeprgbuildoptions)  
+3.3\.  [`setWantSort(do_sort)`](#setwantsort)  
 4\.  [Final steps](#finalsteps)  
 5\.  [External checkers](#external)  
 
@@ -78,7 +79,11 @@ function! SyntaxCheckers_ruby_mri_GetLocList() dict
                 \ '%W%f:%l: %m,' .
                 \ '%-C%.%#'
 
-    return SyntasticMake({ 'makeprg': makeprg, 'errorformat': errorformat })
+    let loclist = SyntasticMake({ 'makeprg': makeprg, 'errorformat': errorformat })
+
+    call self.setWantSort(1)
+
+    return loclist
 endfunction
 
 call g:SyntasticRegistry.CreateAndRegisterChecker({
@@ -187,7 +192,6 @@ Pass in `'subtype': 'Style'` to cause all location list items to be marked as "S
 
 Currently, the postprocessing functions that can be specified are:
 
-* `sort` - groups errors by file, then sorts them by line number, then type, and column number
 * `compressWhitespace` - replaces runs of whitespace in error text with single blanks
 * `cygwinRemoveCR` - removes carriage return characters from error text
 * `filterForeignErrors` - filters out the errors referencing other files.
@@ -215,6 +219,14 @@ Variables `g:syntastic_<filetype>_<checker-name>_<option>` also have buffer-loca
 If omitted, `exe` defaults to `self.getExecEscaped()` (which is the checker's exe set by `CreateAndRegisterChecker()`), and `fname` is the name of the file being checked, both properly escaped for being passed to a shell.
 
 The values in `a:options` can be either strings, or lists (of strings). Strings are used unchanged, and the user is responsible for escaping all characters that are special to the shell. List values have their elements automatically escaped (using Vim's idea of shell escaping for the current shell), then the results are joined, separated by spaces. This applies both to the values set inside the checkers, and to the values read from user variables, as described above.
+
+<a name="setwantsort"></a>
+
+### 3.3\. `setWantSort(do_sort)`
+
+Use this function to enable sorting of the list of errors returned by the checker.
+
+By default, errors are passed along as they are produced by the checker.  If you enable sorting, they are grouped by file, then sorted by line number, then type, then column number.
 
 <a name="finalsteps"></a>
 
