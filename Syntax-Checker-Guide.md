@@ -226,7 +226,7 @@ The values in `a:options` can be either strings, or lists (of strings). Strings 
 
 Use this function to enable sorting of the list of errors returned by the checker.
 
-By default, errors are passed along as they are produced by the checker.  If you enable sorting, they are grouped by file, then sorted by line number, then type, then column number.
+By default, errors are passed along as they are produced by the checker.  If you enable sorting, they are grouped by file, then sorted by line number, then grouped by type (errors take priority over warnings), then sorted by column number.
 
 <a name="finalsteps"></a>
 
