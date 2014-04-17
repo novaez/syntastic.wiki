@@ -1,5 +1,9 @@
 ## Development version
 
+### Core changes:
+* New option `g:syntastic_sort_aggregated_errors` (@lcd047)
+* Various bugs have been fixed.
+
 ### Syntax checker changes:
 * Added [[lint|R:---lint]] checker for R (@lcd047)
 * Added [[svtools|R:---svtools]] checker for R (@lcd047)
