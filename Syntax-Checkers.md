@@ -204,6 +204,7 @@ The following checkers are supported by syntastic:
     * [[twiglint|Twig:---twiglint]]
 * __TypeScript:__
     * [[tsc|TypeScript:---tsc]]
+    * [[tslint|TypeScript:---tslint]]
 * __Vala:__
     * [[valac|Vala:---valac]]
 * __Verilog:__
