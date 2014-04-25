@@ -11,7 +11,8 @@
 3.2\.  [`makeprgBuild(options)`](#makeprgbuildoptions)  
 3.3\.  [`setWantSort(do_sort)`](#setwantsort)  
 4\.  [Final steps](#finalsteps)  
-5\.  [External checkers](#external)  
+5\.  [Duplicate checkers](#duplicates)  
+6\.  [External checkers](#external)  
 
 - - -
 
@@ -102,11 +103,11 @@ Lets go over the parts of this file in detail.
 
 ### 2.1\. `IsAvailable()` callback
 
-This callback is used by the core to determine whether the checker is available. It should verify that the checker exe is installed and that any other environment dependencies are met. The checker exe is defined below as the checker's `exec` attribute, and is available here as `self.getExec()`.
+This callback is used by the core to determine whether the checker is available. It should verify that the checker exe is installed and that any other environment dependencies are met. The checker exe is set by the `exec` attribute in the call to `CreateAndRegisterChecker()` (see [below](#calltosyntasticregistry)), and is available here as `self.getExec()`.
 
-If the callback simply checks that the checker exe is present, the callback may be omitted (there is a default function that just returns `executable(self.getExec())`).
+If the callback should just check that the checker exe is present, you may omit this function: there is a default callback that simply returns `executable(self.getExec())`.
 
-The same checker exe but properly escaped for being run in a shell is available as `self.getExecEscaped()`.  This is useful for example when checking versions:
+The checker exe with all special characters properly escaped for being run in a shell is available as `self.getExecEscaped()`.  This is useful for example when checking versions:
 ```vim
 let checker_new = syntastic#util#versionIsAtLeast(syntastic#util#getVersion(
             \ self.getExecEscaped() . ' --version'), [2, 1])
@@ -236,9 +237,33 @@ If your new checker handles a filetype previously unknown to syntastic, you shou
 
 Last but not least, write a short description of the checker for the [[wiki|Syntax-Checkers]], and include it in your pull request. If your checker has non-standard options, make sure to document them too.
 
+<a name="duplicates"></a>
+
+## 5\. Duplicate checkers
+
+Sometimes a checker can handle several different filetypes.  The preferred way to deal with this situation is to write the code for a single filetype, then add redirections to it from the other filetypes, rather than copying the code and changing the names.  To make a redirection, just add an attribute `'redirect': '<target-filetype>/<target-checker>'` to `CreateAndRegisterChecker()`, and add the files in the home directory of the target filetype to `runtimepath`.  For example:
+```vim
+if exists("g:loaded_syntastic_cpp_cppcheck_checker")
+    finish
+endif
+let g:loaded_syntastic_cpp_cppcheck_checker = 1
+
+runtime! syntax_checkers/c/*.vim
+
+call g:SyntasticRegistry.CreateAndRegisterChecker({
+    \ 'filetype': 'cpp',
+    \ 'name': 'cppcheck',
+    \ 'redirect': 'c/cppcheck'})
+
+" vim: set et sts=4 sw=4:
+```
+The redirected checkers will have their own user options `g:syntastic_<filetype>_<checker-name>_<option>` independently of those of the target checker, but the defaults and the internal options set by `makeprgBuild()` will of course be the same for all filetypes.  If you absolutely must have different defaults or different internal options for `makeprgBuild()`, then using redirections is not appropriate, and you need to copy the checker and make the relevant adjustments.
+
+In the example above, the cppcheck checker can handle both C and C++ files, the main code is the c/cppcheck, and cpp/cppcheck is just a redirection to it.  Options `g:syntastic_c_cppcheck_args` and `g:syntastic_cpp_cppcheck_args` are independent of each other (and apply only to the corresponding filetypes), but the internal `args_after` ia still the same for both checkers (namely `'-q --enable=style'`, not shown above).
+
 <a name="external"></a>
 
-## 5\. External checkers
+## 6\. External checkers
 
 Syntastic can use checkers located in foreign plugins, outside syntastic's tree.  To create such a checker, write it following the above description and put it in a file `syntax_checkers/<filetype>/<checker>.vim` in the root directory of your plugin.
 
