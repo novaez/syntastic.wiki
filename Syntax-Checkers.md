@@ -43,6 +43,7 @@ The following checkers are supported by syntastic:
     * [[csslint|CSS:---csslint]]
     * [[phpcs|CSS:---phpcs]]
     * [[prettycss|CSS:---prettycss]]
+    * [[recess|CSS:---recess]]
 * __Cucumber:__
     * [[cucumber|Cucumber:---cucumber]]
 * __CUDA:__
@@ -110,6 +111,7 @@ The following checkers are supported by syntastic:
     * [[jsonval|JSON:---jsonval]]
 * __LESS:__
     * [[lessc|LESS:---lessc]]
+    * [[recess|LESS:---recess]]
 * __Lex:__
     * [[flex|Lex:---flex]]
 * __LISP:__
