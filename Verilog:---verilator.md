@@ -42,3 +42,10 @@ Set your compiler executable with e.g. (defaults to verilator)
 ```vim
 let g:syntastic_verilog_compiler = 'verilator'
 ```
+
+## Note:
+
+This checker doesn't call the `makeprgBuild()` function, and thus it ignores
+the usual `g:syntastic_verilog_verilator_<option>` variables.  The only
+exception is `g:syntastic_verilog_verilator_exec`, which can still be used to
+override the checker's executable.

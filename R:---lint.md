@@ -30,6 +30,13 @@ the time of this writing, this is not configurable.
 Beware also that the checker is pretty slow when using the default style
 setting of `lint.style`.
 
+## Note:
+
+This checker doesn't call the `makeprgBuild()` function, and thus it ignores
+the usual `g:syntastic_r_lint_<option>` variables.  The only exception is
+`g:syntastic_r_lint_exec`, which can still be used to override the `R`
+executable.
+
 [0]: http://www.r-project.org/
 [1]: http://cran.r-project.org/web/packages/lint/
 [2]: http://cran.r-project.org/web/packages/lint/lint.pdf

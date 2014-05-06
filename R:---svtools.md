@@ -31,6 +31,13 @@ should probably add something like this to your vimrc:
 set tabstop=8
 ```
 
+## Note:
+
+This checker doesn't call the `makeprgBuild()` function, and thus it ignores
+the usual `g:syntastic_r_svtools_<option>` variables.  The only exception is
+`g:syntastic_r_svtools_exec`, which can still be used to override the `R`
+executable.
+
 [0]: http://www.r-project.org/
 [1]: http://cran.r-project.org/web/packages/svTools/
 [2]: http://cran.r-project.org/web/packages/codetools/

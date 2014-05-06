@@ -18,6 +18,13 @@ This checker uses [curl][3].
 <dd>sets the <code>nsfilter</code> for the parser; see the <a href="http://wiki.whatwg.org/wiki/Validator.nu_Common_Input_Parameters#nsfilter">wiki</a> for details</dd>
 </dl>
 
+## Note:
+
+This checker doesn't call the `makeprgBuild()` function, and thus it ignores
+the usual `g:syntastic_html_validator_<option>` variables.  The only exception
+is `g:syntastic_html_validator_exec`, which can still be used to override
+`curl`'s executable.
+
 [0]: http://validator.nu/
 [1]: http://about.validator.nu/#src
 [2]: http://about.validator.nu/

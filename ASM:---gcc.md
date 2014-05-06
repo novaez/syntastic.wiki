@@ -53,3 +53,10 @@ error format:
 ```vim
 let g:syntastic_error_format = '%f:%l: %trror: %m'
 ```
+
+## Note:
+
+This checker doesn't call the `makeprgBuild()` function, and thus it ignores
+the usual `g:syntastic_asm_gcc_<option>` variables.  The only exception is
+`g:syntastic_asm_gcc_exec`, which can still be used to override the checker's
+executable.

@@ -7,5 +7,10 @@ details.
 To install it, you have to install both [vimlint][1] and
 [vimlparser][0].
 
+## Note:
+
+This checker doesn't call the `makeprgBuild()` function, and thus it ignores
+the usual `g:syntastic_vim_vimlint_<option>` variables.
+
 [0]: https://github.com/ynkdir/vim-vimlparser/
 [1]: https://github.com/syngan/vim-vimlint/

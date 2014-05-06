@@ -66,3 +66,10 @@ Set your compiler executable with e.g. (defaults to `gcc`, or `clang` if
 ```vim
 let g:syntastic_c_compiler = 'clang'
 ```
+
+## Note:
+
+This checker doesn't call the `makeprgBuild()` function, and thus it ignores
+the usual `g:syntastic_c_gcc_<option>` variables.  The only exception is
+`g:syntastic_c_gcc_exec`, which can still be used to override the checker's
+executable.

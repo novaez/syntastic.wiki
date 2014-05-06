@@ -65,3 +65,10 @@ Set your compiler executable with e.g. (defaults to gcc)
 ```vim
 let g:syntastic_ada_compiler = 'gcc'
 ```
+
+## Note:
+
+This checker doesn't call the `makeprgBuild()` function, and thus it ignores
+the usual `g:syntastic_ada_gcc_<option>` variables.  The only exception is
+`g:syntastic_ada_gcc_exec`, which can still be used to override the checker's
+executable.

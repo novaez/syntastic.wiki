@@ -45,4 +45,11 @@ Set your compiler executable with e.g. (defaults to cobc)
 let g:syntastic_cobol_compiler = 'cobc'
 ```
 
+## Note:
+
+This checker doesn't call the `makeprgBuild()` function, and thus it ignores
+the usual `g:syntastic_cobol_cobc_<option>` variables.  The only exception
+is `g:syntastic_cobol_cobc_exec`, which can still be used to override the
+checker's executable.
+
 [0]: http://www.opencobol.org/

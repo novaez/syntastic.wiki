@@ -43,4 +43,9 @@ to enable this flag and get syntax / type checks through syntastic.
 For best results your current directory should be the project root
 (same situation if you want useful output from `:make`).
 
+## Note:
+
+This checker doesn't call the `makeprgBuild()` function, and thus it ignores
+the usual `g:syntastic_ocaml_camlp4o_<option>` variables.
+
 [0]: http://caml.inria.fr/

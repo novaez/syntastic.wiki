@@ -19,4 +19,11 @@ to your .vimrc:
 let g:syntastic_cuda_arch = "sm_20"
 ```
 
+## Note:
+
+This checker doesn't call the `makeprgBuild()` function, and thus it ignores
+the usual `g:syntastic_cuda_nvcc_<option>` variables.  The only exception is
+`g:syntastic_cuda_nvcc_exec`, which can still be used to override the checker's
+executable.
+
 [0]: https://developer.nvidia.com/cuda-llvm-compiler

@@ -42,3 +42,10 @@ Set your compiler executable with e.g. (defaults to gfortran)
 ```vim
 let g:syntastic_fortran_compiler = 'gfortran'
 ```
+
+## Note:
+
+This checker doesn't call the `makeprgBuild()` function, and thus it ignores
+the usual `g:syntastic_fortran_gfortran_<option>` variables.  The only
+exception is `g:syntastic_fortran_gfortran_exec`, which can still be used to
+override the checker's executable.
