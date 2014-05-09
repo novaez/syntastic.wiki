@@ -105,6 +105,7 @@ The following checkers are supported by syntastic:
     * [[jshint|JavaScript:---jshint]]
     * [[jsl|JavaScript:---jsl]]
     * [[jslint|JavaScript:---jslint]]
+    * [[jslint4java|JavaScript:---jslint4java]]
     * [[jsxhint|JavaScript:---jsxhint]]
 * __JSON:__
     * [[jsonlint|JSON:---jsonlint]]
